@@ -10,6 +10,7 @@
     "types": [
       "vitest/globals"
     ],
-    "jsx": "react-jsx"
+    "jsx": "react-jsx",
+    "jsxImportSource": "react"
   }
 }
