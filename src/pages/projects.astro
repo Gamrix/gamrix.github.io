@@ -1,10 +1,11 @@
 ---
+import ExternalLink from "@/components/external_link.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 ---
 
 <BaseLayout
   title="Projects"
-  description="Highlights from John Clow's open-source hardware design work."
+  description="Highlights from John Clow's open-source hardware design work, teaching, and writing."
 >
   <section class="container mx-auto px-4 py-16 md:py-24">
     <div class="max-w-4xl space-y-6">
@@ -22,19 +23,19 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 
       <div class="space-y-4 text-muted-foreground">
         <p>
-          John Clow served as the lead developer of PyRTL during his junior and senior years at UCSB,
-          where he worked in the Architecture Lab researching and developing improved ways for describing flow graphs for hardware.
+          I was the lead developer of PyRTL during my junior and senior years at UCSB,
+          where I worked in the Architecture Lab researching better ways to describe flow graphs for hardware.
         </p>
         <p>
-          PyRTL is a Python-based hardware description language that provides classes for register-transfer level design, simulation, tracing, and testing suitable for teaching and research, with goals emphasizing simplicity, usability, clarity, and extensibility pyrtl.
+          PyRTL is a Python-based hardware description language that provides classes for register-transfer level design, simulation, tracing, and testing. It's built for teaching and research, with a focus on simplicity, usability, clarity, and extensibility.
         </p>
       </div>
 
       <section class="space-y-3">
-        <h3 class="text-lg font-semibold tracking-tight">His work included:</h3>
+        <h3 class="text-lg font-semibold tracking-tight">My work included:</h3>
         <ul class="list-disc space-y-2 pl-5 text-muted-foreground">
-          <li>First author on the foundational paper "A Pythonic Approach for Rapid Hardware Prototyping and Instrumentation" presented at the 2017 Field Programmable Logic and Applications (FPL) </li>
-          <li>Developing the core framework that allows hardware designers to specify digital hardware using Python rather than traditional HDLs like Verilog or VHDL</li>
+          <li>First author on the foundational paper "A Pythonic Approach for Rapid Hardware Prototyping and Instrumentation", presented at the 2017 International Conference on Field Programmable Logic and Applications (FPL)</li>
+          <li>Developing the core framework that lets hardware designers specify digital hardware in Python rather than traditional HDLs like Verilog or VHDL</li>
           <li>Creating simulation, synthesis, and optimization tools within the PyRTL ecosystem</li>
           <li>Building educational examples and documentation to make hardware design more accessible</li>
         </ul>
@@ -42,15 +43,38 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 
       <p class="text-muted-foreground">
         See more at
-        <a
-          class="text-primary underline"
-          href="https://github.com/UCSBarchlab/PyRTL"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          GitHub - UCSBarchlab/PyRTL
-        </a>
+        <ExternalLink href="https://github.com/UCSBarchlab/PyRTL">GitHub - UCSBarchlab/PyRTL</ExternalLink>
       </p>
+    </article>
+
+    <article class="mt-12 space-y-4 rounded-xl border bg-card/60 p-8 shadow-sm backdrop-blur">
+      <h2 class="text-2xl font-semibold tracking-tight">
+        2. PyTorch Compiler (pytorch/pytorch) - Contributor
+      </h2>
+      <p class="text-muted-foreground">
+        I worked on the PyTorch compiler, optimizing TorchScript graph compute usage.
+      </p>
+      <p class="text-muted-foreground">
+        See more at
+        <ExternalLink href="https://github.com/pytorch/pytorch">GitHub - pytorch/pytorch</ExternalLink>
+      </p>
+    </article>
+
+    <article class="mt-12 space-y-4 rounded-xl border bg-card/60 p-8 shadow-sm backdrop-blur">
+      <h2 class="text-2xl font-semibold tracking-tight">Courses I Taught</h2>
+      <ul class="list-disc space-y-2 pl-5 text-muted-foreground">
+        <li><ExternalLink href="https://cs231n.github.io/">CS231N</ExternalLink>: Convolutional Neural Networks for Visual Recognition</li>
+        <li><ExternalLink href="https://web.stanford.edu/class/cs224n/">CS224N</ExternalLink>: Natural Language Processing with Deep Learning</li>
+        <li>CS242: Programming Languages</li>
+        <li><ExternalLink href="https://stanford.edu/class/cs107/index">CS107</ExternalLink>: Computer Organization and Systems Programming</li>
+      </ul>
+    </article>
+
+    <article class="mt-12 space-y-4 rounded-xl border bg-card/60 p-8 shadow-sm backdrop-blur">
+      <h2 class="text-2xl font-semibold tracking-tight">Writing</h2>
+      <ul class="list-disc space-y-2 pl-5 text-muted-foreground">
+        <li><ExternalLink href="https://engineering.creditkarma.com/the-value-of-asking-for-help">The Value of Asking For Help</ExternalLink> @ Credit Karma</li>
+      </ul>
     </article>
   </section>
 </BaseLayout>

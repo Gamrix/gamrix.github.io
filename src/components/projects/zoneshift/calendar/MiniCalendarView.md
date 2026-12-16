@@ -1,6 +1,6 @@
 # Mini Calendar Layout Considerations
 
-This mini calendar view is designed specifically for narrow phone-sized layouts where a traveller needs a quick sense of their upcoming week without panning through the denser timeline. Key considerations:
+This mini calendar view is designed specifically for narrow phone-sized layouts where a traveler needs a quick sense of their upcoming week without panning through the denser timeline. Key considerations:
 
 ## Screen Fit & Scannability
 - The entire 24-hour cycle fits inside a single viewport column by capping the column height at `min(26rem, 70vh)`. This prevents the line from exceeding the screen on compact devices while keeping hour-to-pixel ratios consistent.
